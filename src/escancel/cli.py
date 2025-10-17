@@ -53,7 +53,6 @@ def main():
     @kb.add("c-c")
     @kb.add("q")
     def exit_app(event):
-        """Exit without cancelling"""
         event.app.exit(result=[])
 
     @kb.add("enter", eager=True)
@@ -66,7 +65,7 @@ def main():
         Frame(checkbox_list, title="Your Jobs")
     ])
 
-    app = Application(layout=Layout(root_container), key_bindings=kb, full_screen=True)
+    app = Application(layout=Layout(root_container), key_bindings=kb, full_screen=False, erase_when_done=True)
     selected_jobs = app.run()
 
     if not selected_jobs:
