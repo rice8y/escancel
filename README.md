@@ -37,6 +37,16 @@ uv tool install -e .
 
 This is useful if you plan to modify the code locally.
 
+## Upgrade
+
+To upgrade escancel to the latest version:
+
+```bash
+uv tool upgrade escancel
+```
+
+This will fetch the latest version from the original source and update your installation.
+
 ## License
 
 This project is distributed under the MIT License. See [LICENSE](LICENSE).
