@@ -1,11 +1,12 @@
 [project]
 name = "escancel"
-version = "0.1.1"
+version = "0.2.0"
 description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
-    "prompt-toolkit>=3.0.52",
+    "rich>=14.2.0",
+    "textual>=7.1.0",
 ]
 
 [project.scripts]
