@@ -1,13 +1,29 @@
 [project]
 name = "escancel"
-version = "0.2.0"
-description = "Add your description here"
+version = "1.0.0.post1"
+description = "A simple CLI tool to interactively cancel SLURM jobs."
+authors = [
+    { name = "Eito Yoneyama" },
+]
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
     "rich>=14.2.0",
     "textual>=7.1.0",
 ]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.urls]
+Repository = "https://github.com/rice8y/escancel"
+Issues = "https://github.com/rice8y/escancel/issues"
 
 [project.scripts]
 escancel = "escancel.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
