@@ -5,9 +5,17 @@ It lists your active jobs and lets you interactively select which ones to cancel
 
 ## Installation
 
-You can install this CLI tool using `uv` in two different ways:
+You can install this CLI tool using `uv` in the following ways:
 
-### A. Install directly from GitHub (recommended)
+### A. Install from PyPI (Recommended)
+
+```bash
+uv tool install escancel
+```
+
+This installs the latest release from PyPI.
+
+### B. Install directly from GitHub
 
 ```bash
 uv tool install git+https://github.com/rice8y/escancel.git
@@ -15,7 +23,7 @@ uv tool install git+https://github.com/rice8y/escancel.git
 
 This will fetch and install the latest version directly from the repository.
 
-### B. Install from a local clone
+### C. Install from a local clone
 
 1. Clone the repository:
 
